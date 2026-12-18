@@ -1,0 +1,297 @@
+{
+ "bnci2014_008": {
+  "interpolate": true,
+  "car": false,
+  "derivation": "common_monopolar"
+ },
+ "bnci2014_009": {
+  "interpolate": true,
+  "car": false,
+  "derivation": "common_monopolar"
+ },
+ "bnci2015_001": {
+  "interpolate": true,
+  "car": false,
+  "derivation": "common_monopolar"
+ },
+ "bnci2015_013": {
+  "interpolate": true,
+  "car": false,
+  "derivation": "common_monopolar"
+ },
+ "cattan2019_phmd": {
+  "interpolate": true,
+  "car": false,
+  "derivation": "common_monopolar"
+ },
+ "cho2017": {
+  "interpolate": true,
+  "car": false,
+  "derivation": "common_monopolar"
+ },
+ "ds001787": {
+  "interpolate": true,
+  "car": true,
+  "derivation": "common_monopolar"
+ },
+ "ds002680": {
+  "interpolate": true,
+  "car": false,
+  "derivation": "common_monopolar"
+ },
+ "ds002721": {
+  "interpolate": true,
+  "car": false,
+  "derivation": "common_monopolar"
+ },
+ "ds002778": {
+  "interpolate": true,
+  "car": false,
+  "derivation": "common_monopolar"
+ },
+ "ds003004": {
+  "interpolate": true,
+  "car": false,
+  "derivation": "common_monopolar"
+ },
+ "ds003690": {
+  "interpolate": true,
+  "car": false,
+  "derivation": "common_monopolar"
+ },
+ "ds003775": {
+  "interpolate": true,
+  "car": false,
+  "derivation": "common_monopolar"
+ },
+ "ds003825": {
+  "interpolate": true,
+  "car": false,
+  "derivation": "common_monopolar"
+ },
+ "ds003846": {
+  "interpolate": true,
+  "car": false,
+  "derivation": "common_monopolar"
+ },
+ "ds003969": {
+  "interpolate": true,
+  "car": true,
+  "derivation": "common_monopolar"
+ },
+ "ds004148": {
+  "interpolate": true,
+  "car": false,
+  "derivation": "common_monopolar"
+ },
+ "ds004262": {
+  "interpolate": true,
+  "car": false,
+  "derivation": "common_monopolar"
+ },
+ "ds004279": {
+  "interpolate": true,
+  "car": false,
+  "derivation": "common_monopolar"
+ },
+ "ds004315": {
+  "interpolate": true,
+  "car": false,
+  "derivation": "common_monopolar"
+ },
+ "ds004572": {
+  "interpolate": true,
+  "car": false,
+  "derivation": "common_monopolar"
+ },
+ "ds004902": {
+  "interpolate": true,
+  "car": false,
+  "derivation": "common_monopolar"
+ },
+ "ds005095": {
+  "interpolate": true,
+  "car": false,
+  "derivation": "common_monopolar"
+ },
+ "ds005342": {
+  "interpolate": true,
+  "car": false,
+  "derivation": "common_monopolar"
+ },
+ "ds005620": {
+  "interpolate": true,
+  "car": false,
+  "derivation": "common_monopolar"
+ },
+ "eegmmidb": {
+  "interpolate": true,
+  "car": false,
+  "derivation": "common_monopolar"
+ },
+ "epflp300": {
+  "interpolate": true,
+  "car": false,
+  "derivation": "common_monopolar"
+ },
+ "erpcore_flanker": {
+  "interpolate": true,
+  "car": true,
+  "derivation": "common_monopolar"
+ },
+ "erpcore_mmn": {
+  "interpolate": true,
+  "car": true,
+  "derivation": "common_monopolar"
+ },
+ "erpcore_n170": {
+  "interpolate": true,
+  "car": true,
+  "derivation": "common_monopolar"
+ },
+ "erpcore_n2pc": {
+  "interpolate": true,
+  "car": true,
+  "derivation": "common_monopolar"
+ },
+ "erpcore_n400": {
+  "interpolate": true,
+  "car": true,
+  "derivation": "common_monopolar"
+ },
+ "erpcore_p3": {
+  "interpolate": true,
+  "car": true,
+  "derivation": "common_monopolar"
+ },
+ "faced": {
+  "interpolate": true,
+  "car": false,
+  "derivation": "common_monopolar"
+ },
+ "hinss2021_rsraw": {
+  "interpolate": true,
+  "car": false,
+  "derivation": "common_monopolar"
+ },
+ "hinss2021_workload_epochs": {
+  "interpolate": true,
+  "car": false,
+  "derivation": "common_monopolar"
+ },
+ "hmc-sleep": {
+  "interpolate": false,
+  "car": false,
+  "derivation": "mixed_mastoid_referential"
+ },
+ "lee2019-erp": {
+  "interpolate": true,
+  "car": false,
+  "derivation": "common_monopolar"
+ },
+ "lee2019-mi": {
+  "interpolate": true,
+  "car": false,
+  "derivation": "common_monopolar"
+ },
+ "lee2019-ssvep": {
+  "interpolate": true,
+  "car": false,
+  "derivation": "common_monopolar"
+ },
+ "lee2021mobile": {
+  "interpolate": true,
+  "car": false,
+  "derivation": "common_monopolar"
+ },
+ "liu2020_beta": {
+  "interpolate": true,
+  "car": false,
+  "derivation": "common_monopolar"
+ },
+ "mamem1": {
+  "interpolate": true,
+  "car": false,
+  "derivation": "common_monopolar"
+ },
+ "mamem2": {
+  "interpolate": true,
+  "car": false,
+  "derivation": "common_monopolar"
+ },
+ "nakanishi2015": {
+  "interpolate": true,
+  "car": true,
+  "derivation": "common_monopolar"
+ },
+ "nm000136": {
+  "interpolate": true,
+  "car": false,
+  "derivation": "common_monopolar"
+ },
+ "nm000227": {
+  "interpolate": true,
+  "car": false,
+  "derivation": "common_monopolar"
+ },
+ "nm000265": {
+  "interpolate": true,
+  "car": false,
+  "derivation": "common_monopolar"
+ },
+ "nm000310": {
+  "interpolate": true,
+  "car": false,
+  "derivation": "common_monopolar"
+ },
+ "physiomotion_artifact_ds006386": {
+  "interpolate": true,
+  "car": false,
+  "derivation": "common_monopolar"
+ },
+ "regait_start": {
+  "interpolate": true,
+  "car": true,
+  "derivation": "common_monopolar"
+ },
+ "regait_stop": {
+  "interpolate": true,
+  "car": true,
+  "derivation": "common_monopolar"
+ },
+ "schirrmeister2017": {
+  "interpolate": true,
+  "car": false,
+  "derivation": "common_monopolar"
+ },
+ "seed-v": {
+  "interpolate": true,
+  "car": false,
+  "derivation": "common_monopolar"
+ },
+ "seed_iv": {
+  "interpolate": true,
+  "car": false,
+  "derivation": "common_monopolar"
+ },
+ "siena": {
+  "interpolate": true,
+  "car": false,
+  "derivation": "common_monopolar"
+ },
+ "stieger2021": {
+  "interpolate": true,
+  "car": false,
+  "derivation": "common_monopolar"
+ },
+ "thielen2021": {
+  "interpolate": true,
+  "car": false,
+  "derivation": "common_monopolar"
+ },
+ "wang2016": {
+  "interpolate": true,
+  "car": false,
+  "derivation": "common_monopolar"
+ }
+}

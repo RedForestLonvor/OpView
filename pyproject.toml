@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "opview"
+version = "1.0.0"
+description = "OpView: Operator-Preconditioned Multi-View EEG Foundation Model (ICLR 2027)"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.4",
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "scikit-learn>=1.4",
+    "mne>=1.6",
+    "timm",
+    "tqdm",
+]
+
+[project.urls]
+Repository = "https://github.com/RedForestLonvor/OpView"
+
+[project.optional-dependencies]
+# Store, bank and evaluation-cache builders (opview/data/builders, compass_datasets, chbmit_corrected).
+data = [
+    "moabb",
+    "pyedflib",
+    "wfdb",
+    "h5py",
+    "pandas>=2.0",
+]
+# Hugging Face export, upload, and remote repo-id loading (opview.hub, scripts/export_hf.py, scripts/push_to_hub.py).
+hub = [
+    "huggingface_hub",
+    "safetensors",
+]
+
+[tool.setuptools.packages.find]
+include = ["opview*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

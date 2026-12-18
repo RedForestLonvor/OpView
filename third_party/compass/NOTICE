@@ -1,0 +1,23 @@
+EEG-FM-Benchmark (EEG-FM-Compass), vendored subset
+
+Source:   https://github.com/Dingkun0817/EEG-FM-Benchmark
+Commit:   680b12b7678e86a6b33a4fff94076db936c1656b ("Update README.md", 2026-08-11)
+License:  MIT, Copyright (c) 2026 Dingkun_Liu (see LICENSE in this directory)
+
+Every file here is byte-identical to the file of the same path at that commit
+(checked against the git blob of each path). Nothing was edited.
+
+Files and why they are here:
+  run_finetuning.py, utils/*.py, models/config.py, models/DL/__init__.py
+      The official probe loop used for every frozen single-view score: CLI
+      defaults, set_seed, the LOSO and within-subject splitters, train_model,
+      evaluate_model, the Dropout+Linear head and the plugin loader.
+      opview.eval.compass puts this directory on sys.path and registers the
+      OpView frozen-feature plugin.
+  datasets/{BNCI2014001,BNCI2014008,BNCI2014009,BNCI2015001,SEED,CHB_MIT}/Preprocess_Dataset.py,
+  datasets/EEGMAT/Preprocess_EEGMAT.py
+      The official dataset generators behind the evaluation cells of those
+      datasets (used only by the cell builders; they need moabb or pyedflib).
+
+The probe and trainer need torch, numpy, scikit-learn, scipy, pandas, mne,
+timm and tqdm.

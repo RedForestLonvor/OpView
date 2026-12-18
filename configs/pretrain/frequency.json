@@ -1,0 +1,30 @@
+{
+ "view": "frequency",
+ "model": {
+  "dim": 192,
+  "heads": 8,
+  "depth": 8,
+  "max_drop_path": 0.1
+ },
+ "corpus": "pretraining",
+ "support_rule": "default",
+ "steps": 30000,
+ "schedule_steps": 30000,
+ "warmup": 1500,
+ "sampler": {
+  "updates_per_epoch": 1000,
+  "windows_per_update": 32,
+  "cost_budget": 2072576,
+  "max_batch": 16
+ },
+ "statistics": {
+  "batches": 512,
+  "minimum_windows": 32
+ },
+ "checkpoint_every": 5000,
+ "seed": 0,
+ "lr": 0.0004,
+ "weight_decay": 0.05,
+ "gradient_clip": 1.0,
+ "origin": "OpView Frequency: standardized log-power autoencoder"
+}

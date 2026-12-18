@@ -1,0 +1,9 @@
+repo_path	sha256	bytes	objective_mask	step	config
+weights/30k/waveform.pt	92d8126eca83eb06cc419ca87eb6f996df8ddc6d4238054cf83970f191f40892	17775407	masked waveform (25% of 250-ms channel atoms hidden, hidden-only loss)	30000	configs/pretrain/waveform.json
+weights/30k/dynamics.pt	28fd40bb14d4effa766aeb11c210ce96673edad0191caa22fbeb243027cc9ee4	17565523	future-change prediction	30000	configs/pretrain/dynamics.json
+weights/30k/frequency.pt	0e819c25371e866aafd0e8f89ea29ed08c1eb639c65bcc70353491cdda11caac	15053787	autoencoder (mask 0%)	30000	configs/pretrain/frequency.json
+weights/30k/relation.pt	186d9101ccd57ee66038781e42dfcd28f01d4820cbbcd9641df7818cbfbce00f	20167845	autoencoder (mask 0%)	30000	configs/pretrain/relation.json
+weights/30k/projective.pt	1d5ba346e2ec2f3d9f3350c83d1d3013299bd6303df21c18d337a214a6dc78e5	17199947	autoencoder (mask 0%)	30000	configs/pretrain/projective.json
+weights/mask25_30k/frequency.pt	26213ea754cfc1a88c2a5223a6198ceb05196011a7b603f8df1d449d66e615f0	15053851	masked channel_1hz, fraction 0.25	30000	configs/pretrain_mae/frequency.json
+weights/mask25_30k/relation.pt	39b3762f0ab2e3df94c37d2b2a815706799ca308f7110b2073f29327910e2930	20169877	masked chart_unit, fraction 0.25	30000	configs/pretrain_mae/relation.json
+weights/mask25_30k/projective.pt	4a4ff428a1dc65bbf80baebcbdf1c5d5b6e89af4db899d14f3bb6575f3dc9f1c	17200011	masked point_span2, fraction 0.25	30000	configs/pretrain_mae/projective.json

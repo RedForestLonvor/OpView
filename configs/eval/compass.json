@@ -1,0 +1,54 @@
+{
+ "sketch": {
+  "k": {"waveform": 32768, "dynamics": 32768, "frequency": 8192, "relation": 24576, "projective": 8192},
+  "seed": 20260916,
+  "standardize": {
+   "encoder": {"waveform": "none", "dynamics": "none", "frequency": "none", "relation": "none",
+               "projective": "none"},
+   "operator": {"waveform": "none", "dynamics": "none", "frequency": "none", "relation": "none",
+                "projective": "none"}
+  },
+  "relation": {"encoder_supports": "all", "operator_supports": "all", "operator_states": "local"},
+  "widths": {
+   "encoder": {
+    "waveform": {"macro": 16384, "micro": 16384},
+    "dynamics": {"dense": 32768},
+    "frequency": {"dense": 8192},
+    "relation": {"anchor": 4096, "summary": 2048, "scale": 2048},
+    "projective": {"dense": 8192}
+   },
+   "operator": {
+    "waveform": {"moments": 32768},
+    "dynamics": {"moments": 32768},
+    "frequency": {"power": 4096, "coherence": 4096},
+    "relation": {"local": {"shape": 6144, "scale": 2048},
+                 "pooled": {"shape_mean": 2048, "shape_std": 2048, "scale_mean": 2048, "scale_std": 2048}},
+    "projective": {"moments": 8192}
+   }
+  }
+ },
+ "views": ["waveform", "dynamics", "frequency", "relation", "projective"],
+ "arms": ["T", "RC", "O"],
+ "reference": {"bnci2014001": {"waveform": "car_rescaled", "dynamics": "car_rescaled", "frequency": "car_rescaled", "relation": "recorded", "projective": "recorded"},
+               "bnci2015001": {"waveform": "car_rescaled", "dynamics": "car_rescaled", "frequency": "car_rescaled", "relation": "recorded", "projective": "recorded"},
+               "nakanishi2015": {"waveform": "car_rescaled", "dynamics": "car_rescaled", "frequency": "car_rescaled", "relation": "recorded", "projective": "recorded"}},
+ "probe": {"rng": "per_run", "seeds": [0, 1, 2], "epoch_eval": false},
+ "transforms": {"waveform": ["raw"], "dynamics": ["raw"],
+                "frequency": ["raw"], "relation": ["raw"],
+                "projective": ["raw"]},
+ "datasets": {
+  "bnci2014001": {"within": 0.30},
+  "bnci2014004": {"within": 0.30},
+  "bnci2015001": {"within": 0.30},
+  "bnci2014008": {"within": 0.05},
+  "bnci2014009": {"within": 0.10},
+  "nakanishi2015": {"within": 0.80},
+  "eegmat": {"within": 0.60},
+  "seed": {"within": "usage"},
+  "chbmit": {"within": "usage"},
+  "seed_vig": {"within": 0.10},
+  "sleepedf": {"within": 0.10},
+  "things_eeg2": {"within": null, "within_na": "Compass's within-subject split takes a fraction of each label per subject; with one row per image label it leaves no test rows"},
+  "tuab": {"within": null, "within_na": "Compass defines no within-subject protocol for TUAB"}
+ }
+}

@@ -1,0 +1,619 @@
+{
+ "stores": [
+  {
+   "dataset_id": "bnci2015_013",
+   "store": "shards_errp_epfl/bnci2015_013",
+   "split": "bnci2015_013.json"
+  },
+  {
+   "dataset_id": "cattan2019_phmd",
+   "store": "shards_extended/cattan2019_phmd",
+   "split": "cattan2019_phmd.json"
+  },
+  {
+   "dataset_id": "cho2017",
+   "store": "shards_cho_empirical_div32_v1/cho2017",
+   "split": "cho2017.json"
+  },
+  {
+   "dataset_id": "ds001787",
+   "store": "shards_extended/ds001787",
+   "split": "ds001787.json"
+  },
+  {
+   "dataset_id": "ds002680",
+   "store": "shards_openneuro/ds002680",
+   "split": "ds002680.json"
+  },
+  {
+   "dataset_id": "ds002721",
+   "store": "shards_openneuro/ds002721",
+   "split": "ds002721.json"
+  },
+  {
+   "dataset_id": "ds002778",
+   "store": "shards_openneuro/ds002778",
+   "split": "ds002778.json"
+  },
+  {
+   "dataset_id": "ds003004",
+   "store": "shards_bids4/ds003004",
+   "split": "ds003004.json"
+  },
+  {
+   "dataset_id": "ds003690",
+   "store": "shards_extended/ds003690",
+   "split": "ds003690.json"
+  },
+  {
+   "dataset_id": "ds003775",
+   "store": "shards_finish/ds003775",
+   "split": "ds003775.json"
+  },
+  {
+   "dataset_id": "ds003825",
+   "store": "shards_ds003825_restored/ds003825",
+   "split": "ds003825.json"
+  },
+  {
+   "dataset_id": "ds003846",
+   "store": "shards_openneuro/ds003846",
+   "split": "ds003846.json"
+  },
+  {
+   "dataset_id": "ds003969",
+   "store": "shards_extended/ds003969",
+   "split": "ds003969.json"
+  },
+  {
+   "dataset_id": "ds004148",
+   "store": "shards_openneuro/ds004148",
+   "split": "ds004148.json"
+  },
+  {
+   "dataset_id": "ds004262",
+   "store": "shards_openneuro/ds004262",
+   "split": "ds004262.json"
+  },
+  {
+   "dataset_id": "ds004279",
+   "store": "shards_openneuro/ds004279",
+   "split": "ds004279.json"
+  },
+  {
+   "dataset_id": "ds004315",
+   "store": "shards_bids3/ds004315",
+   "split": "ds004315.json"
+  },
+  {
+   "dataset_id": "ds004572",
+   "store": "shards_openneuro/ds004572",
+   "split": "ds004572.json"
+  },
+  {
+   "dataset_id": "ds004902",
+   "store": "shards_bids4/ds004902",
+   "split": "ds004902.json"
+  },
+  {
+   "dataset_id": "ds005095",
+   "store": "shards_openneuro/ds005095",
+   "split": "ds005095.json"
+  },
+  {
+   "dataset_id": "ds005342",
+   "store": "shards_finish/ds005342",
+   "split": "ds005342.json"
+  },
+  {
+   "dataset_id": "ds005620",
+   "store": "shards_bids4/ds005620",
+   "split": "ds005620.json"
+  },
+  {
+   "dataset_id": "eegmmidb",
+   "store": "shards_nonbids/eegmmidb",
+   "split": "eegmmidb.json"
+  },
+  {
+   "dataset_id": "epflp300",
+   "store": "shards_record_recovery/epflp300",
+   "split": "epflp300.json"
+  },
+  {
+   "dataset_id": "erpcore_flanker",
+   "store": "shards_extended/erpcore_flanker",
+   "split": "erpcore_flanker.json"
+  },
+  {
+   "dataset_id": "erpcore_mmn",
+   "store": "shards_extended/erpcore_mmn",
+   "split": "erpcore_mmn.json"
+  },
+  {
+   "dataset_id": "erpcore_n170",
+   "store": "shards_extended/erpcore_n170",
+   "split": "erpcore_n170.json"
+  },
+  {
+   "dataset_id": "erpcore_n2pc",
+   "store": "shards_extended/erpcore_n2pc",
+   "split": "erpcore_n2pc.json"
+  },
+  {
+   "dataset_id": "erpcore_n400",
+   "store": "shards_extended/erpcore_n400",
+   "split": "erpcore_n400.json"
+  },
+  {
+   "dataset_id": "erpcore_p3",
+   "store": "shards_extended/erpcore_p3",
+   "split": "erpcore_p3.json"
+  },
+  {
+   "dataset_id": "faced",
+   "store": "shards_extended/faced",
+   "split": "faced.json"
+  },
+  {
+   "dataset_id": "hinss2021_rsraw",
+   "store": "shards_extended/hinss2021_rsraw",
+   "split": "hinss2021_rsraw.json"
+  },
+  {
+   "dataset_id": "hinss2021_workload_epochs",
+   "store": "shards_short/hinss2021_workload_epochs",
+   "split": "hinss2021_workload_epochs.json"
+  },
+  {
+   "dataset_id": "hmc-sleep",
+   "store": "shards_nonbids/hmc-sleep",
+   "split": "hmc-sleep.json"
+  },
+  {
+   "dataset_id": "lee2019-erp",
+   "store": "shards_nonbids/lee2019-erp",
+   "split": "lee2019-erp.json"
+  },
+  {
+   "dataset_id": "lee2019-mi",
+   "store": "shards_nonbids/lee2019-mi",
+   "split": "lee2019-mi.json"
+  },
+  {
+   "dataset_id": "lee2019-ssvep",
+   "store": "shards_nonbids/lee2019-ssvep",
+   "split": "lee2019-ssvep.json"
+  },
+  {
+   "dataset_id": "lee2021mobile",
+   "store": "shards_bids4/lee2021mobile",
+   "split": "lee2021mobile.json"
+  },
+  {
+   "dataset_id": "liu2020_beta",
+   "store": "shards_short/liu2020_beta",
+   "split": "liu2020_beta.json"
+  },
+  {
+   "dataset_id": "mamem1",
+   "store": "shards_extended/mamem1",
+   "split": "mamem1.json"
+  },
+  {
+   "dataset_id": "mamem2",
+   "store": "shards_extended/mamem2",
+   "split": "mamem2.json"
+  },
+  {
+   "dataset_id": "nm000136",
+   "store": "shards_bids3/nm000136",
+   "split": "nm000136.json"
+  },
+  {
+   "dataset_id": "nm000227",
+   "store": "shards_bids3/nm000227",
+   "split": "nm000227.json"
+  },
+  {
+   "dataset_id": "nm000265",
+   "store": "shards_bids3/nm000265",
+   "split": "nm000265.json"
+  },
+  {
+   "dataset_id": "nm000310",
+   "store": "shards_bids3/nm000310",
+   "split": "nm000310.json"
+  },
+  {
+   "dataset_id": "physiomotion_artifact_ds006386",
+   "store": "shards_bids3/physiomotion_artifact_ds006386",
+   "split": "physiomotion_artifact_ds006386.json"
+  },
+  {
+   "dataset_id": "regait_start",
+   "store": "shards_extended/regait_start",
+   "split": "regait_start.json"
+  },
+  {
+   "dataset_id": "regait_stop",
+   "store": "shards_extended/regait_stop",
+   "split": "regait_stop.json"
+  },
+  {
+   "dataset_id": "schirrmeister2017",
+   "store": "shards_bids4/schirrmeister2017",
+   "split": "schirrmeister2017.json"
+  },
+  {
+   "dataset_id": "seed-v",
+   "store": "shards_nonbids/seed-v",
+   "split": "seed-v.json"
+  },
+  {
+   "dataset_id": "seed_iv",
+   "store": "shards_extended/seed_iv",
+   "split": "seed_iv.json"
+  },
+  {
+   "dataset_id": "siena",
+   "store": "shards_nonbids/siena",
+   "split": "siena.json"
+  },
+  {
+   "dataset_id": "stieger2021",
+   "store": "shards_nonbids/stieger2021",
+   "split": "stieger2021.json"
+  },
+  {
+   "dataset_id": "thielen2021",
+   "store": "shards_extended/thielen2021",
+   "split": "thielen2021.json"
+  },
+  {
+   "dataset_id": "wang2016",
+   "store": "shards_short/wang2016",
+   "split": "wang2016.json"
+  }
+ ],
+ "banks": [
+  {
+   "dataset_id": "mi_bmpi",
+   "bank": "coordinate_free/mi_bmpi"
+  },
+  {
+   "dataset_id": "dong2023",
+   "bank": "banks_short/dong2023"
+  },
+  {
+   "dataset_id": "milimb_eeg",
+   "bank": "banks_header_recovery/milimb_eeg"
+  },
+  {
+   "dataset_id": "mamem3",
+   "bank": "banks_finish/mamem3"
+  },
+  {
+   "dataset_id": "ds003810",
+   "bank": "banks_finish/ds003810"
+  },
+  {
+   "dataset_id": "dicis_eegfmmi",
+   "bank": "banks_finish/dicis_eegfmmi"
+  }
+ ],
+ "weights": {
+  "waveform": {
+   "bnci2015_013": 0.008799897737238887,
+   "cattan2019_phmd": 0.0029752603309076042,
+   "cho2017": 0.023109737639917964,
+   "dicis_eegfmmi": 0.0032750140193285268,
+   "dong2023": 0.012760597913786129,
+   "ds001787": 0.009565625961715458,
+   "ds002680": 0.01677347809999673,
+   "ds002721": 0.009322306418682112,
+   "ds002778": 0.001959477486732416,
+   "ds003004": 0.01299272507987565,
+   "ds003690": 0.025118081037878336,
+   "ds003775": 0.023501788278442088,
+   "ds003810": 0.005822737776576623,
+   "ds003825": 0.0237804467991834,
+   "ds003846": 0.017097839791324548,
+   "ds003969": 0.01494315365355481,
+   "ds004148": 0.052869320145444466,
+   "ds004262": 0.005310856087392904,
+   "ds004279": 0.01363830674962924,
+   "ds004315": 0.008285619598645788,
+   "ds004572": 0.013321551336770368,
+   "ds004902": 0.030792425309190873,
+   "ds005095": 0.007614344217516791,
+   "ds005342": 0.015715849045675714,
+   "ds005620": 0.0036755963157462813,
+   "eegmmidb": 0.026050084207433797,
+   "epflp300": 0.006455076411865068,
+   "erpcore_flanker": 0.010871553024858864,
+   "erpcore_mmn": 0.009475623040198443,
+   "erpcore_n170": 0.009327283042358974,
+   "erpcore_n2pc": 0.009545026050111467,
+   "erpcore_n400": 0.00819736875416579,
+   "erpcore_p3": 0.007672794074309969,
+   "faced": 0.02303656341251599,
+   "hinss2021_rsraw": 0.006556543563745437,
+   "hinss2021_workload_epochs": 0.006303792712395495,
+   "hmc-sleep": 0.03568939893153655,
+   "lee2019-erp": 0.02798070773289207,
+   "lee2019-mi": 0.02647619329947537,
+   "lee2019-ssvep": 0.03210657887752145,
+   "lee2021mobile": 0.028131730076973067,
+   "liu2020_beta": 0.012273489659891543,
+   "mamem1": 0.008313811177687432,
+   "mamem2": 0.007927137660800722,
+   "mamem3": 0.007592185434319138,
+   "mi_bmpi": 0.003699790069640752,
+   "milimb_eeg": 0.00781120934886985,
+   "nm000136": 0.01233149972813818,
+   "nm000227": 0.007384440108204072,
+   "nm000265": 0.010401383908597106,
+   "nm000310": 0.007087986910233592,
+   "physiomotion_artifact_ds006386": 0.0576081065689033,
+   "regait_start": 0.014402881080456354,
+   "regait_stop": 0.01375989465393456,
+   "schirrmeister2017": 0.014734432845179855,
+   "seed-v": 0.012442185632780819,
+   "seed_iv": 0.012174288572095437,
+   "siena": 0.014688904214166174,
+   "stieger2021": 0.06592917204415952,
+   "thielen2021": 0.0591118028517583,
+   "wang2016": 0.013427043486671824
+  },
+  "dynamics": {
+   "bnci2015_013": 0.010956613768148639,
+   "cattan2019_phmd": 0.0019757064928909588,
+   "cho2017": 0.023018855642590694,
+   "dicis_eegfmmi": 0.0032621346080609027,
+   "dong2023": 0.006355207615667885,
+   "ds001787": 0.006352005276581108,
+   "ds002680": 0.020884392816572447,
+   "ds002721": 0.006190430171362803,
+   "ds002778": 0.001951771591040876,
+   "ds003004": 0.008627753018448285,
+   "ds003690": 0.031274126216771524,
+   "ds003775": 0.023409364491863996,
+   "ds003810": 0.005799839115964649,
+   "ds003825": 0.029608658940440364,
+   "ds003846": 0.021288250438465377,
+   "ds003969": 0.009922925194444888,
+   "ds004148": 0.04855910310935328,
+   "ds004262": 0.0035266469779707773,
+   "ds004279": 0.009056448243324444,
+   "ds004315": 0.005502023560296456,
+   "ds004572": 0.00884610842218593,
+   "ds004902": 0.03067133016054599,
+   "ds005095": 0.005056266557039586,
+   "ds005342": 0.01565404446038705,
+   "ds005620": 0.0036611415633925905,
+   "eegmmidb": 0.025947638921372834,
+   "epflp300": 0.008037113748424501,
+   "erpcore_flanker": 0.013535999066132448,
+   "erpcore_mmn": 0.011797948676685441,
+   "erpcore_n170": 0.011613252886890385,
+   "erpcore_n2pc": 0.011884361268816607,
+   "erpcore_n400": 0.01020641444211435,
+   "erpcore_p3": 0.009553274788524028,
+   "faced": 0.015297312788127765,
+   "hinss2021_rsraw": 0.006530759118074917,
+   "hinss2021_workload_epochs": 0.004186001494504267,
+   "hmc-sleep": 0.03554904580815426,
+   "lee2019-erp": 0.03483833752878826,
+   "lee2019-mi": 0.026372072284941525,
+   "lee2019-ssvep": 0.01599015782599212,
+   "lee2021mobile": 0.025999380317331962,
+   "liu2020_beta": 0.0061126112964577095,
+   "mamem1": 0.004140558026249044,
+   "mamem2": 0.0039479815893220084,
+   "mamem3": 0.003781164097304576,
+   "mi_bmpi": 0.003685240172257246,
+   "milimb_eeg": 0.0077804907696186285,
+   "nm000136": 0.015353755661441749,
+   "nm000227": 0.007355399853544583,
+   "nm000265": 0.01036047913679441,
+   "nm000310": 0.0035300562478349858,
+   "physiomotion_artifact_ds006386": 0.057381555325925065,
+   "regait_start": 0.0163912384835384,
+   "regait_stop": 0.015659486009854645,
+   "schirrmeister2017": 0.014676487804551552,
+   "seed-v": 0.008262170098218228,
+   "seed_iv": 0.008084274417385127,
+   "siena": 0.01463113822069914,
+   "stieger2021": 0.06566989714753944,
+   "thielen2021": 0.11775867626186824,
+   "wang2016": 0.0066871199609080355
+  },
+  "frequency": {
+   "bnci2015_013": 0.0035951457637721637,
+   "cattan2019_phmd": 0.0016804561137203548,
+   "cho2017": 0.003965054380837159,
+   "dicis_eegfmmi": 0.003052300301560428,
+   "dong2023": 0.011892827520880805,
+   "ds001787": 0.005402759033198054,
+   "ds002680": 0.006852704489933027,
+   "ds002721": 0.0052653297771997065,
+   "ds002778": 0.004667848773969526,
+   "ds003004": 0.007338418110022809,
+   "ds003690": 0.0102613228001137,
+   "ds003775": 0.012974316360641785,
+   "ds003810": 0.005426768913494927,
+   "ds003825": 0.009714445267065162,
+   "ds003846": 0.006985220525383351,
+   "ds003969": 0.008439733759005025,
+   "ds004148": 0.029344427217872407,
+   "ds004262": 0.002999623424020142,
+   "ds004279": 0.007703048946717451,
+   "ds004315": 0.004679798929143824,
+   "ds004572": 0.007524142393713289,
+   "ds004902": 0.016996046095753743,
+   "ds005095": 0.004300656033145856,
+   "ds005342": 0.015821459640109378,
+   "ds005620": 0.008750999162299577,
+   "eegmmidb": 0.02220553343315388,
+   "epflp300": 0.002637182988926855,
+   "erpcore_flanker": 0.004440707982593108,
+   "erpcore_mmn": 0.003871209308252734,
+   "erpcore_n170": 0.0038106058864000297,
+   "erpcore_n2pc": 0.0038995634942367327,
+   "erpcore_n400": 0.003345801178067375,
+   "erpcore_p3": 0.0031346742810225924,
+   "faced": 0.013011276164146629,
+   "hinss2021_rsraw": 0.0036195828768653187,
+   "hinss2021_workload_epochs": 0.005875110238753779,
+   "hmc-sleep": 0.09659367958844417,
+   "lee2019-erp": 0.011431351349409796,
+   "lee2019-mi": 0.0266518131415978,
+   "lee2019-ssvep": 0.13779638837031793,
+   "lee2021mobile": 0.05841693074340098,
+   "liu2020_beta": 0.011438844526768355,
+   "mamem1": 0.03568157037996278,
+   "mamem2": 0.03402202844281974,
+   "mamem3": 0.007075887234041906,
+   "mi_bmpi": 0.003448189924875531,
+   "milimb_eeg": 0.00728001666875167,
+   "nm000136": 0.005037960705039277,
+   "nm000227": 0.007429113594528027,
+   "nm000265": 0.010458978305755389,
+   "nm000310": 0.030420525362485355,
+   "physiomotion_artifact_ds006386": 0.03179211220301623,
+   "regait_start": 0.00958727390716922,
+   "regait_stop": 0.009159270165749658,
+   "schirrmeister2017": 0.014833448317197925,
+   "seed-v": 0.007026734276401773,
+   "seed_iv": 0.006870780923762766,
+   "siena": 0.034877991857952984,
+   "stieger2021": 0.06637221645301497,
+   "thielen2021": 0.04829683979422208,
+   "wang2016": 0.01251395219732103
+  },
+  "relation": {
+   "bnci2015_013": 0.0037370613577351925,
+   "cattan2019_phmd": 0.002620152877391156,
+   "cho2017": 0.0321569997458831,
+   "dicis_eegfmmi": 0.003122129590846395,
+   "ds001787": 0.00842393592495844,
+   "ds002680": 0.007123209691068898,
+   "ds002721": 0.008209657398074091,
+   "ds002778": 0.004840479280836674,
+   "ds003004": 0.011441999091489118,
+   "ds003690": 0.010666920551802773,
+   "ds003775": 0.03326842630658311,
+   "ds003810": 0.008004039524797543,
+   "ds003825": 0.010098866084185877,
+   "ds003846": 0.007260956694362046,
+   "ds003969": 0.013159637372208054,
+   "ds004148": 0.06823098005321307,
+   "ds004262": 0.004676987325861331,
+   "ds004279": 0.01201052839026139,
+   "ds004315": 0.007296702680715606,
+   "ds004572": 0.01173157881472014,
+   "ds004902": 0.04358883332888612,
+   "ds005095": 0.0067055463025271975,
+   "ds005342": 0.021603287277225863,
+   "ds005620": 0.009079791899399912,
+   "eegmmidb": 0.03617096287965977,
+   "epflp300": 0.002741283744460635,
+   "erpcore_flanker": 0.004616833277032694,
+   "erpcore_mmn": 0.004024022296775195,
+   "erpcore_n170": 0.003961026601792683,
+   "erpcore_n2pc": 0.0040534957422856946,
+   "erpcore_n400": 0.0034811847729392816,
+   "erpcore_p3": 0.0032584131199188465,
+   "faced": 0.02028707111222599,
+   "hinss2021_rsraw": 0.009281246337175593,
+   "hinss2021_workload_epochs": 0.006009518629775841,
+   "hmc-sleep": 0.034023343969232164,
+   "lee2019-erp": 0.011882595088370019,
+   "lee2019-mi": 0.03639464900646331,
+   "lee2019-ssvep": 0.030931917925310658,
+   "lee2021mobile": 0.018456632861569976,
+   "liu2020_beta": 0.010632214944038952,
+   "mamem1": 0.00800963958121378,
+   "mamem2": 0.007637113017924134,
+   "mamem3": 0.007314415454351511,
+   "mi_bmpi": 0.0035270762165205563,
+   "milimb_eeg": 0.010737428124675161,
+   "nm000136": 0.005236830301099239,
+   "nm000227": 0.010150783490943258,
+   "nm000265": 0.014297928416407514,
+   "nm000310": 0.006828663689126971,
+   "physiomotion_artifact_ds006386": 0.08154830710509624,
+   "regait_start": 0.011997218482960393,
+   "regait_stop": 0.011461627819018352,
+   "schirrmeister2017": 0.02025421500908332,
+   "seed-v": 0.010957168402410285,
+   "seed_iv": 0.010721245768310792,
+   "siena": 0.036285865486228676,
+   "stieger2021": 0.09062741945918125,
+   "thielen2021": 0.05020613666646525,
+   "wang2016": 0.01293579763492298
+  },
+  "projective": {
+   "bnci2015_013": 0.0077690052221678855,
+   "cattan2019_phmd": 0.002626713825356655,
+   "cho2017": 0.0293569209155482,
+   "dicis_eegfmmi": 0.0030234436708788007,
+   "ds001787": 0.008445029734310276,
+   "ds002680": 0.014808494694357802,
+   "ds002721": 0.008230214647030101,
+   "ds002778": 0.005031454558911247,
+   "ds003004": 0.011470650229103384,
+   "ds003690": 0.022175542100713333,
+   "ds003775": 0.041497190380484994,
+   "ds003810": 0.005375463913704702,
+   "ds003825": 0.020994609356257122,
+   "ds003846": 0.015094857985050733,
+   "ds003969": 0.013192589531904114,
+   "ds004148": 0.08244347471593531,
+   "ds004262": 0.00468869865413727,
+   "ds004279": 0.012040603143718189,
+   "ds004315": 0.0073149738613863926,
+   "ds004572": 0.01176095506937333,
+   "ds004902": 0.05437029387693311,
+   "ds005095": 0.006722337208413167,
+   "ds005342": 0.014508635397956871,
+   "ds005620": 0.009438024149192216,
+   "eegmmidb": 0.03149761898114851,
+   "epflp300": 0.005698875583639191,
+   "erpcore_flanker": 0.009597969742964842,
+   "erpcore_mmn": 0.008365570496469693,
+   "erpcore_n170": 0.008234608268011706,
+   "erpcore_n2pc": 0.008426843066054991,
+   "erpcore_n400": 0.007237061447844988,
+   "erpcore_p3": 0.006773939767467863,
+   "faced": 0.020337870597663735,
+   "hinss2021_rsraw": 0.011576912074910573,
+   "hinss2021_workload_epochs": 0.005565314503010455,
+   "lee2019-erp": 0.02470281712216796,
+   "lee2019-mi": 0.024442423326381656,
+   "lee2019-ssvep": 0.015887511272637347,
+   "lee2021mobile": 0.020147562621797874,
+   "liu2020_beta": 0.006073372254016307,
+   "mamem1": 0.004113978300458656,
+   "mamem2": 0.003922638080692389,
+   "mamem3": 0.003756891449937318,
+   "mi_bmpi": 0.0034155905298778075,
+   "milimb_eeg": 0.007211190953189258,
+   "nm000136": 0.010886886262285966,
+   "nm000227": 0.0068172040108429015,
+   "nm000265": 0.009602401138202234,
+   "nm000310": 0.003507395551741058,
+   "physiomotion_artifact_ds006386": 0.10171883677217423,
+   "regait_start": 0.012965295238469383,
+   "regait_stop": 0.012386486817597568,
+   "schirrmeister2017": 0.013602606726819915,
+   "seed-v": 0.01098460550822107,
+   "seed_iv": 0.010748092116177816,
+   "siena": 0.037717480590717105,
+   "stieger2021": 0.060864819743294635,
+   "thielen2021": 0.05218695929882055,
+   "wang2016": 0.006644192941467281
+  }
+ }
+}

@@ -1,0 +1,1 @@
+{"dataset_id":"dicis_eegfmmi","dev":["AB"],"held_out":["GH"],"policy":"study_subject_70_15_15_v1","pretrain":["CD","EF"],"schema":"opview_pretraining_subject_split_three_way_v1","study_id":"dicis_eegfmmi","study_subjects":["AB","CD","EF","GH"],"subject_to_study":{"AB":"AB","CD":"CD","EF":"EF","GH":"GH"},"subjects":["AB","CD","EF","GH"],"test":["GH"],"train":["AB","CD","EF"]}

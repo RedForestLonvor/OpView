@@ -1,0 +1,33 @@
+{
+ "view": "relation",
+ "model": {
+  "dim": 192,
+  "heads": 8,
+  "max_anchors": 14,
+  "max_drop_path": 0.1,
+  "temporal_depth": 2,
+  "temporal_kernel": 3,
+  "readout_seed": 20260930
+ },
+ "corpus": "pretraining",
+ "support_rule": "default",
+ "steps": 30000,
+ "schedule_steps": 30000,
+ "warmup": 1500,
+ "sampler": {
+  "updates_per_epoch": 1000,
+  "windows_per_update": 32,
+  "cost_budget": 3440640,
+  "max_batch": 8
+ },
+ "statistics": {
+  "batches": 512,
+  "minimum_windows": 32
+ },
+ "checkpoint_every": 5000,
+ "seed": 0,
+ "lr": 0.0004,
+ "weight_decay": 0.05,
+ "gradient_clip": 1.0,
+ "origin": "OpView Relation: reference-free anchor cross-spectral graph autoencoder"
+}
