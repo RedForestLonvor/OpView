@@ -8,9 +8,21 @@ Honglin Li¹, Ang Li², Haifeng Liu¹,², Longjie Ran¹, Zhenyu Wang¹,\*, Hongl
 
 \*Corresponding authors: `wangzhy2@shanghaitech.edu.cn`, `huhl1@shanghaitech.edu.cn`
 
+[![ICLR 2027](https://img.shields.io/badge/ICLR-2027-blue.svg)](#citation)
+[![Hugging Face 30k](https://img.shields.io/badge/%F0%9F%A4%97%20Weights-opview--30k-yellow.svg)](https://huggingface.co/Anony-0x3f/opview-v2-30k)
+[![Hugging Face Mask25](https://img.shields.io/badge/%F0%9F%A4%97%20Weights-opview--mask25-orange.svg)](https://huggingface.co/Anony-0x3f/opview-v2-mask25)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
 ---
 
 ## Overview
+
+<p align="center">
+  <img src="docs/assets/opview_architecture.png" alt="OpView: Operator-Preconditioned Multi-View Pretraining" width="100%"/>
+</p>
+<p align="center">
+  <em>Each OpView encoder takes an operator-defined observation (solid arrow) and predicts its native target (dashed arrow) under independent self-supervised pretraining.</em>
+</p>
 
 EEG foundation models aim to learn general-purpose representations from raw recordings, yet different physiological structures are not equally accessible in a single signal space under finite data, capacity, optimization, and readout budgets (**feature-space mismatch**).
 
@@ -25,6 +37,13 @@ EEG foundation models aim to learn general-purpose representations from raw reco
 | **Projective** | Degree 1–3 spherical-harmonic spatial projector & log RMS (62.5 ms) | Global sign, high-degree detail | Spatial-topographic autoencoder (also 25%-masked variant) | 4.29 M |
 
 **Total size:** 19.3 M inference-time feature-extractor parameters (21.83 M full checkpoints including pretraining-only heads) · **Pretraining corpus:** 61 public EEG datasets (2,321 h, zero exposure to all 13 EEG-FM-Compass benchmarks) · **Compute:** 24–27 A100-eq. GPU-hours total.
+
+<p align="center">
+  <img src="docs/assets/opview_views_specialization.png" alt="Pretraining Progress and Five-View Specialization across 13 Datasets" width="92%"/>
+</p>
+<p align="center">
+  <em>Every encoder learns its pretraining task beyond the strongest training-free baseline (a), and the five views specialize across all 13 EEG-FM-Compass datasets (b).</em>
+</p>
 
 ---
 
@@ -50,8 +69,8 @@ Pretrained checkpoints (both standard `30k` and 25%-masked `mask25_30k` variants
 import numpy as np
 from opview.hub import from_pretrained
 
-# Load from a local exported folder or Hugging Face repo ID
-model = from_pretrained("path/to/opview-30k")  # or "<org>/opview-30k"
+# Load directly from Hugging Face Hub (or a local exported folder)
+model = from_pretrained("Anony-0x3f/opview-v2-30k")  # 25%-masked variant: "Anony-0x3f/opview-v2-mask25"
 
 # x_uv: float32 array in microvolts, shape [B, C, T] at 256 Hz
 x_uv = np.random.randn(4, 8, 1024).astype(np.float32) * 10.0
