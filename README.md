@@ -38,11 +38,61 @@ EEG foundation models aim to learn general-purpose representations from raw reco
 
 **Total size:** 19.3 M inference-time feature-extractor parameters (21.83 M full checkpoints including pretraining-only heads) · **Pretraining corpus:** 61 public EEG datasets (2,321 h, zero exposure to all 13 EEG-FM-Compass benchmarks) · **Compute:** 24–27 A100-eq. GPU-hours total.
 
+---
+
+## Main Results (13 EEG-FM-Compass Benchmarks)
+
+Five-view **OpView (`R-cal`)** leads or ties the best of **12 released EEG foundation models (13 encoders)** on **11/13** datasets without alignment and **11/12** with alignment, significantly outperforming **13/13** evaluated encoders on clinical **TUAB** (**82.3%** BAC) and **5/5** applicable encoders on **Sleep-EDFx** (**67.8%** BAC).
+
+### Table 2: Five-View OpView vs. Released Encoders & Published Benchmarks
+*(Balanced accuracy, %; `ᵃ`AUROC; `ᵇ`2-way accuracy, %; `ᶜ`RMSE ↓ / Pearson r ↑. **Best released**: top-scoring released encoder under the exact same ridge readout — CB: CBraMod, EM: EEGMamba, EP: EEGPT, ST: ST-EEGFormer. **FM / Trad.**: best of 12 published foundation models and scratch decoders in EEG-FM-Compass. `‡`: pretraining corpus includes the dataset.)*
+
+#### With Alignment (Per-Subject Standardization / EA)
+
+| Dataset | Cross-Subj. Frozen (Ours) | Best Released | Diff. (`p`) | Compass FM | Cross-Subj. Fine-Tuned (Ours) | Compass FM | Within-Subj. Frozen (Ours) | Within-Subj. Fine-Tuned (Ours) |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| **BCI IV-2a** | **61.7** | 58.4 (ST‡) | +3.2 (`0.059`) | 50.5 | **61.8** | 54.2 | **56.5** | 61.2 |
+| **BCI IV-2b** | **80.7** | 71.88 (EP) | **+8.8** (`0.039`) | 79.4 | **81.0** | 78.4 | **79.2** | 80.3 |
+| **BNCI2015001** | 75.7 | **76.6** (ST) | −0.9 (`0.44`) | 72.3 | **73.2** | 69.6 | **72.9** | 75.1 |
+| **BNCI2014009** `ᵃ` | **86.3** | 85.43 (ST) | +0.9 (`0.16`) | 66.5 | **86.6** | 62.8 | 67.5 | **80.6** |
+| **Nakanishi2015** | **96.8** | 94.94 (EP) | +1.9 (`0.81`) | 85.5 | **96.5** | 88.3 | **100.0** | **99.7** |
+| **EEGMat** | **84.4** | 81.0 (ST) | +3.4 (`0.091`) | 59.4 | **93.3** | 58.0 | 91.2 | **99.0** |
+| **BNCI2014008** | **69.3** | 68.5 (ST) | +0.8 (`0.46`) | 57.3 | **62.4** | 58.2 | 58.5 | **57.0** |
+| **SEED** | **58.4** | **58.7** (ST) | −0.3 (`0.85`) | 50.0‡ | 48.1 | **48.7**‡ | 57.3 | **58.1** |
+| **CHB-MIT** | **71.7** | **71.4** (CB) | +0.3 (`0.86`) | 70.9 | **88.8** | 66.9 | **73.1** | **85.6** |
+| **Sleep-EDFx** | **67.8** | 65.9 (EM) | **+1.9** (`0.002`) | 55.7 | **68.5** | 62.9 | 50.9 | **68.5** |
+| **Things-EEG2** `ᵇ` | 58.3 | 60.1 (ST) | −1.8 (`0.006`) | **66.4** | 62.9 | **74.9** | 60.6 | **76.3** |
+| **SEED-VIG, RMSE** `ᶜ` | **0.210** | 0.216 (ST) | −0.005 (`0.096`) | 0.234 | **0.242** | **0.240** | **0.129** | **0.177** |
+| **SEED-VIG, `r`** `ᶜ` | **0.60** | 0.58 (EP) | +0.02 (`0.41`) | n/r | **0.67** | n/r | **0.75** | **0.52** |
+
+#### Without Alignment
+
+| Dataset | Cross-Subj. Frozen (Ours) | Best Released | Diff. (`p`) | Compass FM | Cross-Subj. Fine-Tuned (Ours) | Compass FM | Within-Subj. Frozen (Ours) | Within-Subj. Fine-Tuned (Ours) |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| **BCI IV-2a** | **51.6** | 50.5 (ST‡) | +1.1 (`0.57`) | 48.2 | **56.4** | 53.0 | **56.5** | 53.9 |
+| **BCI IV-2b** | **78.0** | 71.90 (EP) | +6.1 (`0.20`) | 75.6 | **77.8** | **77.7** | **79.2** | 74.4 |
+| **BNCI2015001** | **64.6** | **64.8** (EP) | −0.2 (`1.0`) | 63.4 | **67.0** | 64.1 | **72.9** | 71.8 |
+| **BNCI2014009** `ᵃ` | **86.1** | 85.41 (ST) | +0.7 (`0.23`) | 74.1 | **86.1** | 77.3 | 67.5 | **67.5** |
+| **Nakanishi2015** | **95.8** | 94.81 (EP) | +1.0 (`1.0`) | 85.5 | **96.5** | 92.9 | **100.0** | 95.7 |
+| **EEGMat** | **77.4** | 74.8 (ST) | +2.6 (`0.39`) | 68.6 | **82.2** | 72.6 | 91.2 | **95.6** |
+| **BNCI2014008** | **69.2** | 68.6 (ST) | +0.6 (`0.55`) | 67.1 | 61.4 | **69.9** | 58.5 | 55.1 |
+| **SEED** | 50.8 | **54.5** (ST) | −3.7 (`0.030`) | 52.5‡ | 46.8 | **53.6** | 57.3 | **58.5** |
+| **CHB-MIT** | 71.1 | 67.5 (CB) | **+3.6** (`0.045`) | **75.2** | **89.7** | 78.1 | 73.1 | 87.4 |
+| **TUAB** | **82.3** | 80.5 (EP) | **+1.7** (`0.002`) | 79.6‡ | 80.5 | **81.9**‡ | N/A | N/A |
+| **Sleep-EDFx** | **66.5** | 64.1 (CB) | **+2.4** (`0.002`) | 62.7 | 69.2 | **72.3** | 50.9 | **71.1** |
+| **Things-EEG2** `ᵇ` | 58.1 | 60.1 (ST) | −2.0 (`0.002`) | **75.8** | 61.7 | **80.3** | 60.6 | 74.7 |
+| **SEED-VIG, RMSE** `ᶜ` | 0.232 | **0.226** (ST) | +0.006 (`0.76`) | 0.233 | **0.212** | 0.228 | **0.129** | **0.170** |
+| **SEED-VIG, `r`** `ᶜ` | **0.57** | 0.55 (EP) | +0.02 (`0.16`) | n/r | **0.65** | n/r | **0.75** | **0.56** |
+
+### Why Five Views? Single-View Specialization (Figure 3)
+
+Each view alone specializes in distinct paradigms (shown below for **single-view unaligned** frozen probing), motivating `R-cal` multi-view fusion in Table 2 above:
+
 <p align="center">
   <img src="docs/assets/opview_views_specialization.png" alt="Pretraining Progress and Five-View Specialization across 13 Datasets" width="92%"/>
 </p>
 <p align="center">
-  <em>Every encoder learns its pretraining task beyond the strongest training-free baseline (a), and the five views specialize across all 13 EEG-FM-Compass datasets (b).</em>
+  <em>(a) Every encoder learns its pretraining task beyond the strongest training-free baseline. (b) Single-view unaligned frozen scores across all 13 EEG-FM-Compass datasets — no single view leads everywhere, and calibrated five-view fusion (Table 2) combines their complementary strengths.</em>
 </p>
 
 ---
