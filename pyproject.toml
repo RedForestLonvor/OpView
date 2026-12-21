@@ -21,6 +21,7 @@ dependencies = [
 
 [project.urls]
 Repository = "https://github.com/RedForestLonvor/OpView"
+Paper = "https://arxiv.org/abs/2612.31108"
 
 [project.optional-dependencies]
 # Store, bank and evaluation-cache builders (opview/data/builders, compass_datasets, chbmit_corrected).

@@ -7,6 +7,7 @@ Honglin Li¹, Ang Li², Haifeng Liu¹,², Longjie Ran¹, Zhenyu Wang¹,\*, Hongl
 ¹ShanghaiTech University · ²Shanghai Advanced Research Institute, Chinese Academy of Sciences
 
 [![ICLR 2027](https://img.shields.io/badge/ICLR-2027-blue.svg)](#citation)
+[![arXiv](https://img.shields.io/badge/arXiv-2612.31108-b31b1b.svg)](https://arxiv.org/abs/2612.31108)
 [![Hugging Face 30k](https://img.shields.io/badge/%F0%9F%A4%97%20Weights-opview--30k-yellow.svg)](https://huggingface.co/Anony-0x3f/opview-v2-30k)
 [![Hugging Face Mask25](https://img.shields.io/badge/%F0%9F%A4%97%20Weights-opview--mask25-orange.svg)](https://huggingface.co/Anony-0x3f/opview-v2-mask25)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
@@ -193,7 +194,10 @@ pytest
   title     = {Learning EEG Structure in Its Native Coordinates: Operator-Preconditioned Multi-View Pretraining},
   author    = {Li, Honglin and Li, Ang and Liu, Haifeng and Ran, Longjie and Wang, Zhenyu and Hu, Honglin},
   booktitle = {International Conference on Learning Representations (ICLR)},
-  year      = {2027}
+  year      = {2027},
+  eprint    = {2612.31108},
+  archivePrefix = {arXiv},
+  url       = {https://arxiv.org/abs/2612.31108}
 }
 ```
 
