@@ -6,8 +6,6 @@ Honglin Li¹, Ang Li², Haifeng Liu¹,², Longjie Ran¹, Zhenyu Wang¹,\*, Hongl
 
 ¹ShanghaiTech University · ²Shanghai Advanced Research Institute, Chinese Academy of Sciences
 
-\*Corresponding authors: `wangzhy2@shanghaitech.edu.cn`, `huhl1@shanghaitech.edu.cn`
-
 [![ICLR 2027](https://img.shields.io/badge/ICLR-2027-blue.svg)](#citation)
 [![Hugging Face 30k](https://img.shields.io/badge/%F0%9F%A4%97%20Weights-opview--30k-yellow.svg)](https://huggingface.co/Anony-0x3f/opview-v2-30k)
 [![Hugging Face Mask25](https://img.shields.io/badge/%F0%9F%A4%97%20Weights-opview--mask25-orange.svg)](https://huggingface.co/Anony-0x3f/opview-v2-mask25)
