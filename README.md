@@ -16,6 +16,8 @@ Honglin Li¹, Ang Li², Haifeng Liu¹,², Longjie Ran¹, Zhenyu Wang¹,\*, Hongl
 
 ## Overview
 
+**Paper:** [Learning EEG Structure in Its Native Coordinates: Operator-Preconditioned Multi-View Pretraining (arXiv:2612.31108)](https://arxiv.org/abs/2612.31108)
+
 <p align="center">
   <img src="docs/assets/opview_architecture.png" alt="OpView: Operator-Preconditioned Multi-View Pretraining" width="100%"/>
 </p>
